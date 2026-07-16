@@ -8,6 +8,10 @@ function calculateTotal(order) {
   order.subtotal = total;
 
   // === PRICING RULES — add your rule directly below this line ===
+  const tip = Math.min(Math.max(order.tip || 0, 0), 2);
+
+  total += tip;
+  order.lines.push({ id: "tip-line", label: "Tip", amount: tip });
 
   const tax = Math.round(total * 0.13 * 100) / 100;
   total += tax;
