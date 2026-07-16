@@ -2,10 +2,10 @@
 const MENU = [
 
   // === MENU ITEMS — add your item(s) directly below this line ===
-  {
-    id: "combo",
-    name: "Pizza",
-    price: 6
-  }
+  { name: "Fries", price: 3 },
+  { name: "Soda", price: 2 },
+
+  { id: "cookie", name: "Cookie", price: 2 },
+
 ];
 module.exports = { MENU };
