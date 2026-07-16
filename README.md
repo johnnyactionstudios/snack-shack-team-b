@@ -1,3 +1,3 @@
 # Snack Shack
 ## Features
-- [ ] (add your feature here)
+- [x] Add 13% sales tax to the order total and receipt
