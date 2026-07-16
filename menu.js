@@ -2,6 +2,8 @@
 const MENU = [
 
   // === MENU ITEMS — add your item(s) directly below this line ===
+  { name: "Fries", price: 3 },
+  { name: "Soda", price: 2 },
 
 ];
 module.exports = { MENU };
