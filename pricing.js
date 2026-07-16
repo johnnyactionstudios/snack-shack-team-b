@@ -13,6 +13,10 @@ function calculateTotal(order) {
   total += tip;
   order.lines.push({ id: "tip-line", label: "Tip", amount: tip });
 
+  const tax = Math.round(total * 0.13 * 100) / 100;
+  total += tax;
+  order.lines.push({ id: "tax-line", label: "Tax", amount: tax });
+
   return Math.round(total * 100) / 100;
 }
 module.exports = { calculateTotal };

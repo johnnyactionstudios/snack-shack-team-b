@@ -5,5 +5,7 @@ const MENU = [
   { name: "Fries", price: 3 },
   { name: "Soda", price: 2 },
 
+  { id: "cookie", name: "Cookie", price: 2 },
+
 ];
 module.exports = { MENU };
